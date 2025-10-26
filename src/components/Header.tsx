@@ -1,7 +1,7 @@
 import { Link, NavLink } from "react-router-dom";
 
 export default function Header() {
-  const link = (isActive: boolean) =>
+  const link = ({ isActive }: { isActive: boolean }) =>
     `px-3 py-2 rounded hover:bg-slate-200/60 dark:hover:bg-slate-800 ${isActive ? "font-semibold underline" : ""}`;
 
   return (

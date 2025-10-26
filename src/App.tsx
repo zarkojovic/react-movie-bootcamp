@@ -6,7 +6,7 @@ import Explore from "./pages/Explore";
 import Details from "./pages/Details";
 import Favorites from "./pages/Favorites";
 
-function App() {
+export default function App() {
   return (
     <BrowserRouter>
       <Layout header={<Header />}>
@@ -19,5 +19,3 @@ function App() {
     </BrowserRouter>
   );
 }
-
-export default App;
